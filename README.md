@@ -1,5 +1,4 @@
-# RTL-Design-of-Clock-Gated-UART-
-##  Clock-Gated UART in SystemVerilog
+# Clock-Gated UART in SystemVerilog
 
 A UART built in two versions, with and without clock gating, to measure how much dynamic power clock gating saves on the open-source SKY130 process.
 
@@ -75,9 +74,8 @@ Both synthesized netlists were also simulated, and sent every byte correctly.
 | `design.sv` | The UART and clock-gating design |
 | `testbench.sv` | Self-checking testbench |
 | `uart_power_colab.py` | Synthesis, gate-level simulation, timing and power script for Google Colab |
-
-
-
+| `simulation_log.txt` | Icarus Verilog output: all 94 checks passed |
+| `power_results.txt` | Colab output: area, speed and power of both versions |
 
 
 ## Tools
