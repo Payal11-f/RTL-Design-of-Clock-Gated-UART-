@@ -1,0 +1,76 @@
+1/4 packages
+2/4 Yosys
+3/4 CUDD library
+4/4 OpenSTA (slowest step)
+Tools ready
+Library ready: 12800 kB
+baseline  area   5348.9 um2, 494 cells, 93 flip-flops, 0 clock-gating cells
+gated     area   5391.4 um2, 500 cells, 93 flip-flops, 3 clock-gating cells
+baseline  Idle            ['NETLIST OK: 0 bytes']
+baseline  1 byte per ms   ['NETLIST OK: 1 bytes']
+baseline  Busy both ways  ['NETLIST OK: 11 bytes']
+gated     Idle            ['NETLIST OK: 0 bytes']
+gated     1 byte per ms   ['NETLIST OK: 1 bytes']
+gated     Busy both ways  ['NETLIST OK: 11 bytes']
+clk period_min = 4.30 fmax = 232.77
+Annotated 1918 pin activities.
+vcd          1918
+unannotated     0
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           1.487984e-04 5.915490e-06 1.064706e-09 1.547149e-04  81.6%
+Combinational        7.131446e-06 3.063067e-06 1.143565e-09 1.019566e-05   5.4%
+Clock                5.837915e-06 1.885683e-05 2.859973e-11 2.469478e-05  13.0%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                1.617677e-04 2.783539e-05 2.236870e-09 1.896054e-04 100.0%
+                            85.3%        14.7%         0.0%
+
+================ RESULTS ================
+Area      baseline 5348.9 um2   gated 5391.4 um2   change +0.8%
+Speed     baseline  4.73 ns minimum period = 211 MHz (flip-flop paths, typical corner, no wires)
+Speed     gated     4.30 ns minimum period = 233 MHz (flip-flop paths, typical corner, no wires)
+
+Dynamic power     baseline uW   gated uW   saving
+Idle                  191.530     20.389    89.4%
+1 byte per ms         192.380     27.460    85.7%
+Busy both ways        212.076    189.603    10.6%
+Leakage              0.002311   0.002417
+Sanity checks: OK
+
+--- baseline idle report
+clk period_min = 4.73 fmax = 211.62
+Annotated 1900 pin activities.
+vcd          1900
+unannotated     0
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           1.915297e-04 0.000000e+00 1.258045e-09 1.915310e-04 100.0%
+Combinational        0.000000e+00 0.000000e+00 1.052652e-09 1.052652e-09   0.0%
+Clock                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                1.915297e-04 0.000000e+00 2.310693e-09 1.915320e-04 100.0%
+                           100.0%         0.0%         0.0%
+
+
+--- gated idle report
+clk period_min = 4.30 fmax = 232.77
+Annotated 1918 pin activities.
+vcd          1918
+unannotated     0
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           1.641199e-05 0.000000e+00 1.247111e-09 1.641324e-05  80.5%
+Combinational        0.000000e+00 0.000000e+00 1.136714e-09 1.136714e-09   0.0%
+Clock                3.976884e-06 0.000000e+00 3.349755e-11 3.976917e-06  19.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                2.038888e-05 0.000000e+00 2.417324e-09 2.039129e-05 100.0%
+                           100.0%         0.0%         0.0%
