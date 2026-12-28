@@ -7,7 +7,7 @@ To keep the simulation short, these tests use 16 clocks per bit instead of the 4
 
 ## 1. Non-gated UART: the clock never stops
 
-![Non-gated UART](waveform_non_gated.png)
+
 <img width="1531" height="182" alt="nongated" src="https://github.com/user-attachments/assets/703a56e3-1ba2-4209-a06e-546208a06809" />
 
 
