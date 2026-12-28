@@ -81,7 +81,6 @@ A receive frame takes 153 clocks: 1 start edge, 8 to reach the middle of the sta
 | Serial output | Same | Same |
 | Idle dynamic power | 191.5 µW | 20.4 µW |
 
-For the full explanation, see [THEORY.md](THEORY.md).
 
 
 
