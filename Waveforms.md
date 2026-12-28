@@ -1,6 +1,4 @@
 
-# waveform of testbench
-<img width="1497" height="672" alt="image" src="https://github.com/user-attachments/assets/4c0719cb-a782-46da-b461-53ccb9405534" />
 # Waveforms: gated and non-gated clocks
 
 These waveforms come from running `testbench.sv` in Icarus Verilog on EDA Playground. The time scale is in picoseconds, so 5,000,000 is 5 µs.
