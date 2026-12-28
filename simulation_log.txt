@@ -1,0 +1,33 @@
+[2026-12-28 09:59:02 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module clock_gate declared here: design.sv:19
+       :   -- module reset_sync declared here: design.sv:54
+       :   -- module rx_sync declared here: design.sv:78
+       :   -- module uart_rx declared here: design.sv:188
+       :   -- module uart_top declared here: design.sv:271
+       :   -- module uart_tx declared here: design.sv:106
+VCD info: dumpfile dump.vcd opened for output.
+T1  Reset values
+T2  Register write and read
+T3  Write ignored while disabled
+T4  Transmit
+T5  Frame length, write ignored while busy
+T6  Receive
+T7  Glitch ignored
+T8  Bad stop bit, line stuck low
+T9  Overrun
+T10 40 random bytes in loopback
+T11 115200 baud, sender exact, 2% fast, 2% slow
+T12 test_en keeps all clocks on
+Clock activity at 115200 baud
+  0 bytes in 1 ms: 91.4% fewer flip-flop clock edges
+  1 bytes in 1 ms: 88.6% fewer flip-flop clock edges
+  11 bytes in 1 ms: 24.5% fewer flip-flop clock edges
+ALL TESTS PASSED (94 checks)
+testbench.sv:173: $finish called at 3441800000 (1ps)
+Finding VCD file...
+./dump.vcd
+[2026-12-28 09:59:07 UTC] Opening EPWave...
+Done
