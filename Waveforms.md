@@ -21,7 +21,6 @@ To keep the simulation short, these tests use 16 clocks per bit instead of the 4
 
 ## 2. Gated UART: each clock runs only when needed
 
-![Gated UART](waveform_gated.png)
 <img width="1582" height="851" alt="clock_gating" src="https://github.com/user-attachments/assets/e4bd8b67-0166-406b-9eff-26f099d58a8a" />
 
 *Signals from `u_gated`, the version with clock gating.*
@@ -51,7 +50,6 @@ Each burst lines up with `tx_busy` or `rx_busy`. The transmitter and receiver ha
 
 ## 3. Testbench: proof that both versions match
 
-![Testbench](waveform_testbench.png)
 <img width="1497" height="672" alt="tb_png" src="https://github.com/user-attachments/assets/cb264270-554a-4d3b-948e-c889f53086df" />
 
 
