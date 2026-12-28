@@ -73,7 +73,9 @@ Both synthesized netlists were also simulated, and sent every byte correctly.
 | --- | --- |
 | `design.sv` | The UART and clock-gating design |
 | `testbench.sv` | Self-checking testbench |
-| `uart_power_colab.py` | Synthesis, gate-level simulation, timing and power script for Google Colab |
+| `theory.md` | Gated and non-gated clocks explained, with the findings from this project |
+| `WAVEFORMS.md` | Simulation waveforms, with an explanation of each one |
+| `uart_power.ipynb` | Google Colab notebook for synthesis, gate-level simulation, timing and power, with its output |
 | `simulation_log.txt` | Icarus Verilog output: all 94 checks passed |
 | `power_results.txt` | Colab output: area, speed and power of both versions |
 
